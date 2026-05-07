@@ -1,0 +1,139 @@
+/* Paleta de colors: Morat Mitjanit i Daurat */
+:root {
+    --midnight-dark: #0f0f1e;
+    --midnight-main: #1a1a2e;
+    --midnight-light: #16213e;
+    --gold: #c5a059;
+    --gold-hover: #e2c275;
+    --text-silver: #d1d1d1;
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--midnight-light);
+    color: var(--text-silver);
+    line-height: 1.6;
+}
+
+/* Capçalera */
+header {
+    background-color: var(--midnight-dark);
+    border-bottom: 2px solid var(--gold);
+    padding: 20px 0 0 0;
+}
+
+.header-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo h1 { color: var(--white); margin: 0; font-size: 2rem; letter-spacing: 1px; }
+.logo h1 span { color: var(--gold); }
+
+.empresa-dades p { margin: 2px 0; font-size: 0.85rem; color: var(--gold-hover); text-align: right; }
+
+nav { background: rgba(0, 0, 0, 0.3); margin-top: 20px; }
+nav ul { list-style: none; display: flex; justify-content: center; padding: 12px 0; margin: 0; }
+nav ul li a { color: var(--white); text-decoration: none; margin: 0 15px; font-weight: 600; font-size: 0.9rem; transition: 0.3s; }
+nav ul li a:hover, nav ul li a.active { color: var(--gold); border-bottom: 2px solid var(--gold); }
+
+/* Secció del Formulari */
+.form-section {
+    max-width: 800px;
+    margin: 40px auto;
+    background: var(--midnight-main);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+    border: 1px solid rgba(197, 160, 89, 0.2);
+}
+
+h2 { color: var(--gold); text-align: center; margin-top: 0; text-transform: uppercase; }
+.intro-text { text-align: center; font-size: 0.9rem; margin-bottom: 30px; color: var(--white); }
+
+fieldset {
+    border: 1px solid rgba(197, 160, 89, 0.2);
+    margin-bottom: 25px;
+    padding: 20px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.02);
+}
+
+legend { color: var(--gold); font-weight: bold; padding: 0 10px; font-size: 1.1rem; }
+
+label { display: block; margin: 15px 0 5px; font-weight: 600; color: var(--gold-hover); }
+
+input[type="text"], input[type="email"], input[type="tel"], select, textarea {
+    width: 100%;
+    padding: 12px;
+    background: #0f3460;
+    border: 1px solid #16213e;
+    color: var(--white);
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+input:focus, textarea:focus { outline: 1px solid var(--gold); background: #1a1a2e; }
+
+/* Correcció de mida per Checkbox i Radio */
+.selection-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    background: rgba(0,0,0,0.2);
+    padding: 15px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.option-item { display: flex; align-items: center; gap: 8px; }
+
+input[type="checkbox"], input[type="radio"] {
+    width: 18px; 
+    height: 18px; 
+    margin: 0;
+    cursor: pointer;
+    accent-color: var(--gold);
+}
+
+.option-item label { display: inline; margin: 0; font-size: 0.95rem; cursor: pointer; color: var(--text-silver); }
+
+/* Botó */
+.btn-submit {
+    background: linear-gradient(45deg, var(--gold), var(--gold-hover));
+    color: var(--midnight-dark);
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    width: 100%;
+    cursor: pointer;
+    font-size: 1rem;
+    text-transform: uppercase;
+    transition: 0.4s;
+    margin-top: 10px;
+}
+
+.btn-submit:hover { transform: translateY(-2px); box-shadow: 0 5px 15px rgba(197, 160, 89, 0.4); }
+
+/* Peu de pàgina */
+footer {
+    background-color: var(--midnight-dark);
+    color: var(--text-silver);
+    padding: 40px 20px;
+    border-top: 1px solid var(--gold);
+    text-align: center;
+}
+
+.footer-container { max-width: 1000px; margin: 0 auto; }
+.social-icons span { color: var(--gold); cursor: pointer; padding: 0 5px; }
+.legal { margin-top: 20px; font-size: 0.8rem; }
+.legal a { color: var(--gold); text-decoration: none; }
+.legal a:hover { text-decoration: underline; }

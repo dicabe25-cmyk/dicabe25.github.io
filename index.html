@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>P4A - Gestió d'Incidències | Midnight Tech</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <h1>
+                        <img src="Kingston.png" alt="Logo Kingston" style="max-height: 110px;">
+                </h1>
+            </div>
+            <div class="empresa-dades">
+                <p>Avinguda de l'Estel, 77, 08010 Barcelona</p>
+                <p>NIF: B-98765432Z | Tel: +34 931 22 33 44</p>
+                <p>Kingston</p>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#">Inici</a></li>
+                <li><a href="#">Tarifes</a></li>
+                <li><a href="#">Qui som</a></li>
+                <li><a href="#">Contacte</a></li>
+                <li><a href="#" class="active">Envia la teva incidència</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="form-section">
+            <h2>Envia una incidència</h2>
+            <p class="intro-text">Per favor, complimenteu els següents apartats per facilitar una diagnosi prèvia eficaç.</p>
+            
+            <form action="#">
+                <fieldset>
+                    <legend>Dades del Client</legend>
+                    <div class="input-group">
+                        <label for="nom">Nom Complet:</label>
+                        <input type="text" id="nom" name="nom" placeholder="Ex: Jordi Apruebame" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="email">Correu Electrònic:</label>
+                        <input type="email" id="email" name="email" placeholder="usuari@gmail.com" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="tel">Telèfon de contacte:</label>
+                        <input type="tel" id="tel" name="tel" placeholder="222 222 222" required>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Identificació de l'Equip</legend>
+                    <div class="input-group">
+                        <label for="marca">Marca i Model:</label>
+                        <input type="text" id="marca" name="marca" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="so">Sistema Operatiu:</label>
+                        <select id="so" name="so">
+                            <option value="windows">Windows</option>
+                            <option value="linux">Linux</option>
+                            <option value="macos">macOS</option>
+                        </select>
+                    </div>
+
+                    <label>Tipus d'equip:</label>
+                    <div class="selection-group">
+                        <span class="option-item">
+                            <input type="radio" id="sobretaula" name="tipus" value="sobretaula">
+                            <label for="sobretaula">Sobretaula</label>
+                        </span>
+                        <span class="option-item">
+                            <input type="radio" id="portatil" name="tipus" value="portatil">
+                            <label for="portatil">Portàtil</label>
+                        </span>
+                        <span class="option-item">
+                            <input type="radio" id="servidor" name="tipus" value="servidor">
+                            <label for="servidor">Servidor</label>
+                        </span>
+                    </div>
+
+                    <label>Components (Selecció múltiple):</label>
+                    <div class="selection-group">
+                        <span class="option-item">
+                            <input type="checkbox" id="disc" name="comp" value="disc">
+                            <label for="disc">Disc dur</label>
+                        </span>
+                        <span class="option-item">
+                            <input type="checkbox" id="ram" name="comp" value="ram">
+                            <label for="ram">RAM</label>
+                        </span>
+                        <span class="option-item">
+                            <input type="checkbox" id="cpu" name="comp" value="cpu">
+                            <label for="cpu">CPU</label>
+                        </span>
+                        <span class="option-item">
+                            <input type="checkbox" id="altres" name="comp" value="altres">
+                            <label for="altres">Altres</label>
+                        </span>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Descripció de l'Avaria</legend>
+                    <label for="simptomes">Símptomes (què fa l'equip?):</label>
+                    <textarea id="simptomes" name="simptomes" rows="3" placeholder="Descriu el problema detalladament..." required></textarea>
+
+                    <label for="errors">Beeps o missatges d'error a la pantalla:</label>
+                    <input type="text" id="errors" name="errors" placeholder="Ex: Error 0x00021">
+
+                    <label for="urgencia">Nivell d'Urgència:</label>
+                    <select id="urgencia" name="urgencia">
+                        <option value="baixa">Baixa</option>
+                        <option value="mitjana">Mitjana</option>
+                        <option value="alta">Alta (Crítica)</option>
+                    </select>
+                </fieldset>
+
+                <button type="submit" class="btn-submit">Enviar Incidència</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <p><strong>Horari d'atenció:</strong> Dilluns a Divendres (08:00h - 20:00h)</p>
+                <p class="social-icons">Segueix-nos: <span>PR</span> | <span>IG</span> | <span>Grup de WhatsApp</span></p>
+            </div>
+            <div class="footer-section legal">
+                <p><a href="#">Política de Privacitat</a> | <a href="#">Avís Legal</a></p>
+                <p>&copy; 2026 Midnight Tech Solutions - Tots els drets reservats.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
